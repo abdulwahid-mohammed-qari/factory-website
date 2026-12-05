@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Careers | Rawafed Al-Khaleej</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <!-- Page Header Banner -->
+  <section class="page-banner">
+    <div class="container" style="margin:0 auto;">
+      <small data-i18n="careersBadge">JOIN OUR TEAM</small>
+      <h1 data-i18n="careersTitle">Careers at Rawafed Al-Khaleej</h1>
+      <p data-i18n="careersSub">Build your career connecting global industrial manufacturers with major infrastructure projects across the Gulf & Northeast Africa.</p>
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- Why Work With Us -->
+    <div class="legal-card" style="margin-bottom:2.5rem;">
+      <h2 style="margin-top:0;" data-i18n="whyJoinTitle">Why Work With Us?</h2>
+      <p data-i18n="whyJoinDesc">
+        Since 2014, Rawafed Al-Khaleej has grown through engineering expertise, trusted factory partnerships, and dedicated field execution. We look for driven professionals in technical sales, tender management, and supply chain logistics.
+      </p>
+    </div>
+
+    <!-- Open Positions Grid -->
+    <div class="section-header">
+      <h2 data-i18n="openRolesTitle">Current Openings</h2>
+      <p data-i18n="openRolesSub">Explore open roles or send us your CV for future opportunities</p>
+    </div>
+
+    <div class="product-grid" style="margin-bottom:3rem;">
+      <!-- Role 1 -->
+      <div class="card">
+        <div class="card-body">
+          <span class="badge" data-i18n="jobTypeFull">Full-Time • Gulf / Regional</span>
+          <h3 data-i18n="job1Title">B2B Technical Sales Engineer</h3>
+          <p data-i18n="job1Desc">
+            Manage relationships with city secretariats, municipalities, and contractors for construction petrochemicals and raw building materials.
+          </p>
+          <a href="#applyForm" class="btn" data-i18n="applyNowBtn">Apply Now</a>
+        </div>
+      </div>
+
+      <!-- Role 2 -->
+      <div class="card">
+        <div class="card-body">
+          <span class="badge" data-i18n="jobTypeFull">Full-Time • Gulf / Regional</span>
+          <h3 data-i18n="job2Title">Municipal Equipment Specialist</h3>
+          <p data-i18n="job2Desc">
+            Prepare technical submittals, product demonstrations, and tender proposals for municipal cleaning machinery and fleet solutions.
+          </p>
+          <a href="#applyForm" class="btn" data-i18n="applyNowBtn">Apply Now</a>
+        </div>
+      </div>
+
+      <!-- Role 3 -->
+      <div class="card">
+        <div class="card-body">
+          <span class="badge" data-i18n="jobTypeHybrid">Full-Time • Operations</span>
+          <h3 data-i18n="job3Title">Supply Chain & Logistics Coordinator</h3>
+          <p data-i18n="job3Desc">
+            Coordinate factory shipments, customs clearance, and delivery schedules between partner manufacturers and project sites.
+          </p>
+          <a href="#applyForm" class="btn" data-i18n="applyNowBtn">Apply Now</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Quick Application Form -->
+    <div class="legal-card" id="applyForm">
+      <h2 style="margin-top:0;" data-i18n="applyFormTitle">Submit Your Application</h2>
+      <p data-i18n="applyFormDesc">Fill out the form below and attach your CV link (Google Drive / LinkedIn) or send your resume directly to our HR email.</p>
+
+      <form class="career-form" onsubmit="event.preventDefault(); alert('Application received! Our HR team will review your profile.');">
+        <div class="form-row">
+          <input type="text" placeholder="Full Name / الاسم الكامل" required>
+          <input type="email" placeholder="Email Address / البريد الإلكتروني" required>
+        </div>
+        <div class="form-row">
+          <input type="tel" placeholder="Phone / WhatsApp Number" required>
+          <select required>
+            <option value="" disabled selected>Select Position / اختر الوظيفة</option>
+            <option value="sales">B2B Technical Sales Engineer</option>
+            <option value="municipal">Municipal Equipment Specialist</option>
+            <option value="logistics">Supply Chain & Logistics Coordinator</option>
+            <option value="general">General Application / تقديم عام</option>
+          </select>
+        </div>
+        <input type="url" placeholder="Link to CV / LinkedIn Profile (Optional)">
+        <textarea rows="4" placeholder="Brief summary of your experience..."></textarea>
+        <button type="submit" class="cta-btn" data-i18n="submitAppBtn">Submit Application</button>
+      </form>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+  <script src="js/catalog.js"></script>
+</body>
+</html>

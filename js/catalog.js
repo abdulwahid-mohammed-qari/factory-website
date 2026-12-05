@@ -1,0 +1,493 @@
+const uiText = {
+  en: {
+    contactBadge: "DIRECT CHANNELS",
+contactPageTitle: "Contact Our Sales & Technical Teams",
+contactPageSub: "Reach out directly via WhatsApp or official email for tenders, quotations, and technical consultations.",
+dept1Badge: "MUNICIPAL & GOVERNMENT TENDERS",
+dept1Title: "Government & Municipalities Desk",
+dept1Desc: "For city secretariats (Amanat), municipalities, and ministry supply inquiries.",
+dept2Badge: "CONSTRUCTION & PETROCHEMICALS",
+dept2Title: "Contractors & Projects Sales",
+dept2Desc: "For construction petrochemicals, raw building materials, and bulk project orders.",
+dept3Badge: "TECHNICAL & FACTORY PARTNERSHIPS",
+dept3Title: "Technical Support & Consultations",
+dept3Desc: "For technical datasheets, ISO certifications, and regional logistics coordination.",
+
+
+
+
+
+
+    profileLink: "Company Profile (PDF)",
+profileBadge: "CORPORATE OVERVIEW",
+profileTitle: "Company Profile",
+profileSub: "Rawafed Al-Khaleej Marketing Solutions — Connecting Certified Factories with Major Urban & Infrastructure Projects Since 2014.",
+printProfileBtn: "Download / Print PDF",
+profWhoTitle: "Who We Are",
+profWhoDesc1: "Founded in 2014, Rawafed Al-Khaleej Marketing Solutions operates as a strategic marketing, technical consultation, and supply partner representing internationally certified factories across the Gulf and Northeast Africa.",
+profWhoDesc2: "We bridge the gap between global manufacturing excellence and large-scale public and private development—serving city secretariats (Amanat), municipalities, ministries of housing and transportation, and tier-one contractors with over 90 specialized industrial products.",
+profVisionTitle: "Vision & Mission",
+profVisionItem: "Our Vision: To be the premier regional supply and engineering partner driving modern urban infrastructure, sustainable municipal operations, and high-durability construction across the Gulf and Northeast Africa.",
+profMissionItem: "Our Mission: Delivering ISO-certified equipment and materials on schedule, backed by transparent technical submittals, competitive factory-direct pricing, and continuous field support.",
+profSectorsTitle: "Core Operational Sectors",
+profSec1: "Municipal Cleaning Equipment: Heavy-duty street sweepers, waste compaction systems, containers, and municipal fleet solutions built for high-efficiency city maintenance.",
+profSec2: "Construction Petrochemicals: Specialized concrete admixtures, waterproofing membranes, industrial flooring systems, and protective coatings engineered for harsh climates.",
+profSec3: "Raw Building Materials: High-grade structural inputs and foundational construction supplies meeting strict international engineering codes.",
+profWhyTitle: "Why Government Entities & Contractors Choose Us",
+profWhy1: "12+ Years of Regional Track Record: Proven execution in public tenders and ministry-level supply contracts since 2014.",
+profWhy2: "Accredited Manufacturing Partners: Every product line is backed by ISO 9001 quality management, lab test certificates, and full technical datasheets.",
+profWhy3: "End-to-End Logistics & After-Sales Support: From bill-of-quantities (BOQ) technical consultations to customs clearance, site delivery, and spare parts supply.",
+
+
+
+
+
+    faqLink: "FAQ",
+faqBadge: "HELP & SUPPORT",
+faqTitle: "Frequently Asked Questions",
+faqSub: "Quick answers regarding tenders, quotations, technical certifications, and regional delivery.",
+faqQ1: "1. Which regions and entities does Rawafed Al-Khaleej supply?",
+faqA1: "Since 2014, we have partnered with certified global factories to supply city secretariats (Amanat), municipalities, ministries of housing and transportation, and major contractors across the Gulf and Northeast Africa.",
+faqQ2: "2. How can we request an official quotation or tender submittal?",
+faqA2: "You can browse our Products Catalog, select the required items, and click 'Request a Quote'—or submit your project bill of quantities (BOQ) directly through the Contact form on our Home Page for a free technical consultation.",
+faqQ3: "3. Do your products come with ISO certifications and technical datasheets?",
+faqA3: "Yes. All municipal cleaning equipment, construction petrochemicals, and raw building materials are sourced from internationally accredited manufacturers and include full technical datasheets, lab test reports, and compliance certificates upon request.",
+faqQ4: "4. Can you supply custom specifications or large-volume project orders?",
+faqA4: "Yes. Because we work directly with manufacturing lines, we coordinate custom formulations, specialized equipment configurations, and scheduled bulk deliveries tailored to your project timeline.",
+faqQ5: "5. Do you provide after-sales support and spare parts for municipal machinery?",
+faqA5: "Yes. For municipal cleaning machinery and heavy equipment, we provide ongoing technical support, operator training coordination, and genuine spare parts availability through our partner factories.",
+
+
+
+
+
+
+careersLink: "Careers",
+careersBadge: "JOIN OUR TEAM",
+careersTitle: "Careers at Rawafed Al-Khaleej",
+careersSub: "Build your career connecting global industrial manufacturers with major infrastructure projects across the Gulf & Northeast Africa.",
+whyJoinTitle: "Why Work With Us?",
+whyJoinDesc: "Since 2014, Rawafed Al-Khaleej has grown through engineering expertise, trusted factory partnerships, and dedicated field execution. We look for driven professionals in technical sales, tender management, and supply chain logistics.",
+openRolesTitle: "Current Openings",
+openRolesSub: "Explore open roles or send us your CV for future opportunities",
+jobTypeFull: "Full-Time • Gulf / Regional",
+jobTypeHybrid: "Full-Time • Operations",
+job1Title: "B2B Technical Sales Engineer",
+job1Desc: "Manage relationships with city secretariats, municipalities, and contractors for construction petrochemicals and raw building materials.",
+job2Title: "Municipal Equipment Specialist",
+job2Desc: "Prepare technical submittals, product demonstrations, and tender proposals for municipal cleaning machinery and fleet solutions.",
+job3Title: "Supply Chain & Logistics Coordinator",
+job3Desc: "Coordinate factory shipments, customs clearance, and delivery schedules between partner manufacturers and project sites.",
+applyNowBtn: "Apply Now",
+applyFormTitle: "Submit Your Application",
+applyFormDesc: "Fill out the form below and attach your CV link (Google Drive / LinkedIn) or send your resume directly to our HR email.",
+submitAppBtn: "Submit Application",
+
+
+
+
+
+termsTitle: "Terms & Conditions",
+termsUpdated: "Effective Date: November 2026",
+termsIntro: "Welcome to Rawafed Al-Khaleej Marketing Solutions. By accessing our website, browsing our product catalog, or submitting quotation inquiries, you agree to comply with the following Terms and Conditions.",
+termSec1Title: "1. Scope of Services & Product Catalog",
+termSec1Desc: "Rawafed Al-Khaleej acts as an authorized marketing and supply partner connecting accredited factories across the Gulf and Northeast Africa with city secretariats, municipalities, ministries, and contractors. All product descriptions and technical specifications listed online are for general reference and subject to official datasheet verification.",
+termSec2Title: "2. Quotations & Commercial Orders",
+termSec2Item1: "Submitting an online inquiry or 'Request a Quote' form does not constitute a binding supply contract until a formal commercial quotation is issued and signed by both parties.",
+termSec2Item2: "Prices, minimum order quantities (MOQ), and delivery schedules depend on raw material availability, manufacturing lead times, and destination requirements.",
+termSec2Item3: "Official technical submittals and compliance certificates are provided upon formal tender or purchase order requests.",
+termSec3Title: "3. Intellectual Property",
+termSec3Desc: "All website content, including the Rawafed Al-Khaleej brand name, logos, catalog layouts, text, and graphics, is the exclusive property of Rawafed Al-Khaleej Marketing Solutions or its partner manufacturers and may not be reproduced without written permission.",
+termSec4Title: "4. Limitation of Liability",
+termSec4Desc: "While we strive to keep all technical data and catalog specifications accurate and up to date, Rawafed Al-Khaleej is not liable for indirect or consequential damages arising from reliance on preliminary web specifications without formal engineering consultation.",
+termSec5Title: "5. Amendments & Governing Law",
+termSec5Desc: "We reserve the right to update these Terms and Conditions at any time without prior notice. Commercial agreements and website usage are governed by applicable commercial laws and regulations in the jurisdictions where we operate.",
+
+
+
+
+
+
+    legalBadge: "LEGAL & COMPLIANCE",
+privacyTitle: "Privacy Policy",
+privacyUpdated: "Last Updated: November 2026",
+privacyIntro: "At Rawafed Al-Khaleej Marketing Solutions, we respect the privacy of our corporate, municipal, and government partners. This Privacy Policy explains how we collect, use, and protect information submitted through our website.",
+privSec1Title: "1. Information We Collect",
+privSec1Desc: "When you request a quotation, submit a technical consultation form, or subscribe to our catalog updates, we may collect your full name, entity or company name, official email address, phone or WhatsApp number, and project specifications.",
+privSec2Title: "2. How We Use Your Information",
+privSec2Item1: "Preparing accurate price quotations, technical datasheets, and supply proposals for your projects.",
+privSec2Item2: "Coordinating logistics, deliveries, and technical consultations with our partner factories.",
+privSec2Item3: "Sending updates regarding new municipal cleaning equipment, construction petrochemicals, and raw building materials when subscribed.",
+privSec3Title: "3. Data Sharing & Confidentiality",
+privSec3Desc: "We do not sell, rent, or trade your contact or project data to third parties. Information is shared strictly with our authorized manufacturing partners and logistics teams solely to fulfill your quotation or supply requests.",
+privSec4Title: "4. Data Security & Retention",
+privSec4Desc: "We implement administrative and technical safeguards to protect your business inquiries from unauthorized access. Inquiry records are retained only as long as necessary to support ongoing tenders, supply agreements, and legal obligations.",
+privSec5Title: "5. Your Rights & Contact",
+privSec5Desc: "You may request access to, correction of, or deletion of your contact details from our records at any time by reaching out via our Contact Us section or official email.",
+
+
+
+
+    heroBadge: "Certified Partner for Leading Global Factories (ISO 9001)",
+    heroTitle: "Integrated Solutions for Urban & Construction Projects",
+    heroDesc: "We market and supply over 90 specialized products in municipal cleaning equipment, construction petrochemicals, and raw building materials, in partnership with major factories across the Gulf and Northeast Africa.",
+    exploreBtn: "Explore Our Products",
+    contactHeroBtn: "Get in Touch",
+    quickContactTitle: "Request a Quote or Free Consultation",
+    statProducts: "Specialized Products",
+    statYears: "Years of Experience (Since 2014)",
+    statQuality: "International Standards Compliance",
+    statSupport: "Continuous Support & Free Consultations",
+    aboutBadge: "WHY RAWAFED AL-KHALEEJ?",
+    aboutTitle: "Connecting Leading Manufacturers with Urban Development Projects",
+    aboutDesc1: "Since our launch in 2014, we have worked hand in hand with elite, internationally certified factories to deliver high-value solutions serving city secretariats, municipalities, and ministries of housing and transportation.",
+    aboutDesc2: "Whether you need essential municipal cleaning equipment or specialized petrochemicals and building materials for residential and civil projects, our team ensures seamless supply and comprehensive technical consultations.",
+    browseCatalogBtn: "Browse Full Catalog",
+    catSectionTitle: "Our Core Sectors",
+    catSectionSub: "Explore our specialized supply and marketing lines",
+    cat1Title: "Municipal Cleaning Equipment",
+    cat1Desc: "Integrated solutions to maintain the cleanliness of neighborhoods and public facilities to the highest standards.",
+    cat2Title: "Specialized Petrochemicals",
+    cat2Desc: "High-performance petrochemical materials engineered for the construction sector and infrastructure development.",
+    cat3Title: "Raw Building Materials",
+    cat3Desc: "Reliable, standard-compliant primary building supplies for major residential and civil engineering projects.",
+    viewCategoryBtn: "View Category",
+    home: "Home",
+    tour: "Our Sectors",
+    products: "Products ▾",
+    about: "About Us",
+    contact: "Contact Us",
+    getCall: "Get A Call",
+    catalogTitle: "Our Products",
+    searchPlaceholder: "Search 90+ products...",
+    allCategories: "All Categories",
+    viewSpecs: "View Specifications",
+    backToCatalog: "← Back to Catalog",
+    requestQuote: "Request a Quote",
+    brandSmall: "PROJECT CONSULTATIONS & SUPPLIES",
+    bannerTitle: "Your Trusted Partner for Urban & Construction Solutions",
+    bannerDesc: "Backing city secretariats, municipalities, ministries, and major contractors with certified equipment, specialized petrochemicals, and free technical consultations since 2014.",
+    footerAbout: "Delivering high-value municipal, petrochemical, and construction supply solutions in partnership with leading certified factories across the Gulf and Northeast Africa.",
+    colCompany: "COMPANY",
+    colImportant: "IMPORTANT LINKS",
+    joinTitle: "Join Us",
+    joinDesc: "Subscribe to our newsletter with your email for catalog updates.",
+    sendBtn: "Send",
+    langBtn: "العربية"
+  },
+  ar: {
+    contactBadge: "قنوات التواصل المباشر",
+contactPageTitle: "تواصل مع فرق المبيعات والدعم الفني",
+contactPageSub: "تواصل معنا مباشرة عبر الواتساب أو البريد الإلكتروني الرسمي للمناقصات وعروض الأسعار والاستشارات الفنية.",
+dept1Badge: "المناقصات الحكومية والبلديات",
+dept1Title: "قسم الأمانات والجهات الحكومية",
+dept1Desc: "لاستفسارات الأمانات والبلديات ووزارات الإسكان والنقل وتوريد معدات النظافة.",
+dept2Badge: "المقاولون والبتروكيماويات",
+dept2Title: "مبيعات المشاريع وشركات المقاولات",
+dept2Desc: "لطلبات البتروكيماويات الإنشائية ومواد البناء الخام وتوريدات المشاريع الكبرى.",
+dept3Badge: "الدعم الفني وشراكات المصانع",
+dept3Title: "الاستشارات الفنية واللوجستيات",
+dept3Desc: "لطلب النشرات الفنية وشهادات الجودة ISO وتنسيق الشحن والتوريد الإقليمي.",
+
+
+
+
+
+    profileLink: "الملف التعريفي للشركة (PDF)",
+profileBadge: "نبذة عن الشركة",
+profileTitle: "الملف التعريفي للشركة",
+profileSub: "روافد الخليج للحلول التسويقية — نربط المصانع المعتمدة بمشاريع البنية التحتية والتطوير الحضري الكبرى منذ عام 2014.",
+printProfileBtn: "تحميل / طباعة PDF",
+profWhoTitle: "من نحن",
+profWhoDesc1: "تأسست روافد الخليج للحلول التسويقية عام 2014 كشريك استراتيجي للتسويق والاستشارات الفنية والتوريد، حيث نمثل نخبة من المصانع المعتمدة دولياً في الخليج وشمال شرق أفريقيا.",
+profWhoDesc2: "نعمل كحلقة وصل موثوقة بين كبرى خطوط الإنتاج العالمية ومشاريع التنمية الحكومية والخاصة—ونخدم الأمانات والبلديات ووزارات الإسكان والنقل وكبار المقاولين بأكثر من 90 منتجاً صناعياً متخصصاً.",
+profVisionTitle: "الرؤية والرسالة",
+profVisionItem: "رؤيتنا: أن نكون الشريك الإقليمي الأول للتوريد والحلول الهندسية الداعمة للبنية التحتية الحديثة والخدمات البلدية المستدامة في الخليج وشمال شرق أفريقيا.",
+profMissionItem: "رسالتنا: توريد معدات ومواد معتمدة بشهادات الجودة العالمية في المواعيد المحددة، مدعومة باعتمادات فنية واضحة وأسعار تنافسية مباشرة من المصانع ودعم ميداني مستمر.",
+profSectorsTitle: "قطاعات العمل الأساسية",
+profSec1: "معدات النظافة البلدية: المكانس الآلية الثقيلة، أنظمة كبس ونقل النفايات، الحاويات، وحلول الأساطيل البلدية المصممة لرفع كفاءة نظافة المدن.",
+profSec2: "البتروكيماويات الإنشائية: إضافات الخرسانة المتخصصة، أنظمة العزل المائي، الأرضيات الصناعية، والطلاءات الواقية المصممة لتحمل الظروف المناخية القاسية.",
+profSec3: "مواد البناء الخام: مدخلات إنشائية عالية الجودة ومواد بناء أساسية مطابقة لأدق الأكواد الهندسية الدولية.",
+profWhyTitle: "لماذا تختارنا الجهات الحكومية وكبار المقاولين؟",
+profWhy1: "خبرة إقليمية تتجاوز 12 عاماً: سجل حافل في تنفيذ المناقصات الحكومية وعقود التوريد للوزارات والأمانات منذ عام 2014.",
+profWhy2: "شركاء تصنيع معتمدون: جميع خطوط المنتجات مدعومة بشهادات الجودة ISO 9001 وتقارير الفحص المخبري والنشرات الفنية الكاملة.",
+profWhy3: "إمداد متكامل ودعم ما بعد البيع: بدءاً من الاستشارات الفنية ودراسة جداول الكميات (BOQ) وحتى التخليص الجمركي والتوريد للموقع وتوفير قطع الغيار.",
+
+
+
+
+
+
+    faqLink: "الأسئلة الشائعة",
+faqBadge: "المساعدة والدعم",
+faqTitle: "الأسئلة الشائعة",
+faqSub: "إجابات سريعة حول المناقصات وعروض الأسعار والشهادات الفنية والتوريد الإقليمي.",
+faqQ1: "1. ما هي المناطق والجهات التي تقوم روافد الخليج بالتوريد إليها؟",
+faqA1: "منذ عام 2014، نتعاون مع مصانع عالمية معتمدة لتوريد احتياجات الأمانات والبلديات ووزارات الإسكان والنقل وكبرى شركات المقاولات في الخليج وشمال شرق أفريقيا.",
+faqQ2: "2. كيف يمكننا طلب عرض سعر رسمي أو ملف اعتماد فني لمناقصة؟",
+faqA2: "يمكنكم تصفح كتالوج المنتجات واختيار الأصناف المطلوبة والضغط على 'اطلب عرض سعر'، أو إرسال جدول الكميات الخاص بمشروعكم مباشرة عبر نموذج التواصل في الصفحة الرئيسية للحصول على استشارة فنية مجانية.",
+faqQ3: "3. هل تأتي المنتجات مرفقة بشهادات ISO ونشرات المواصفات الفنية؟",
+faqA3: "نعم، جميع معدات النظافة البلدية والبتروكيماويات الإنشائية ومواد البناء الخام مصدرها مصانع معتمدة دولياً، وتتوفر معها النشرات الفنية الكاملة وتقارير الاختبارات المعملية وشهادات المطابقة عند الطلب.",
+faqQ4: "4. هل يمكنكم توفير مواصفات خاصة أو توريدات بكميات كبيرة للمشاريع الكبرى؟",
+faqA4: "نعم، بفضل شراكتنا المباشرة مع خطوط الإنتاج، نقوم بتنسيق التركيبات الخاصة وتجهيزات المعدات وجداول التوريد المجمعة بما يتناسب مع الجدول الزمني لمشروعكم.",
+faqQ5: "5. هل توفرون خدمات ما بعد البيع وقطع الغيار لمعدات النظافة البلدية؟",
+faqA5: "نعم، بالنسبة لمعدات وآليات النظافة البلدية، نوفر الدعم الفني المستمر وتنسيق تدريب المشغلين وتوفير قطع الغيار الأصلية بالتعاون مع المصانع الشريكة.",
+
+
+
+
+
+
+careersLink: "الوظائف",
+careersBadge: "انضم إلى فريقنا",
+careersTitle: "الوظائف في روافد الخليج",
+careersSub: "ابنِ مسيرتك المهنية في ربط المصانع العالمية الرائدة بمشاريع البنية التحتية الكبرى في الخليج وشمال شرق أفريقيا.",
+whyJoinTitle: "لماذا تعمل معنا؟",
+whyJoinDesc: "منذ عام 2014، نمت روافد الخليج بفضل الخبرة الهندسية والشراكات الموثوقة مع المصانع والتنفيذ الميداني المتقن. نبحث دائماً عن الكفاءات الطموحة في المبيعات الفنية وإدارة المناقصات وسلاسل الإمداد.",
+openRolesTitle: "الوظائف المتاحة حالياً",
+openRolesSub: "تصفح الشواغر المتاحة أو أرسل سيرتك الذاتية للفرص المستقبلية",
+jobTypeFull: "دوام كامل • الخليج / إقليمي",
+jobTypeHybrid: "دوام كامل • العمليات",
+job1Title: "مهندس مبيعات فنية (B2B)",
+job1Desc: "إدارة العلاقات مع الأمانات والبلديات والمقاولين في قطاعات البتروكيماويات الإنشائية ومواد البناء الخام.",
+job2Title: "أخصائي معدات نظافة بلدية",
+job2Desc: "إعداد العروض الفنية والمواصفات والمناقصات الخاصة بآليات ومعدات النظافة البلدية وحلول الأساطيل.",
+job3Title: "منسق سلاسل إمداد ولوجستيات",
+job3Desc: "تنسيق شحنات المصانع والتخليص الجمركي وجداول التسليم بين المصانع الشريكة ومواقع المشاريع.",
+applyNowBtn: "قدّم الآن",
+applyFormTitle: "أرسل طلب التوظيف",
+applyFormDesc: "املأ النموذج أدناه وأرفق رابط سيرتك الذاتية (Google Drive أو LinkedIn) وسيتواصل معك فريق الموارد البشرية.",
+submitAppBtn: "إرسال الطلب",
+
+
+
+
+    termsTitle: "الشروط والأحكام",
+termsUpdated: "تاريخ السريان: نوفمبر 2026",
+termsIntro: "مرحباً بكم في روافد الخليج للحلول التسويقية. بدخولكم إلى موقعنا الإلكتروني أو تصفح كتالوج المنتجات أو إرسال طلبات عروض الأسعار، فإنكم توافقون على الالتزام بالشروط والأحكام التالية.",
+termSec1Title: "1. نطاق الخدمات وكتالوج المنتجات",
+termSec1Desc: "تعمل روافد الخليج كشريك تسويق وتوريد معتمد يربط المصانع الرائدة في الخليج وشمال شرق أفريقيا بالأمانات والبلديات والوزارات والمقاولين. جميع أوصاف المنتجات والمواصفات الفنية المعروضة على الموقع هي لأغراض الاسترشاد العام وتخضع للتحقق عبر النشرات الفنية الرسمية.",
+termSec2Title: "2. عروض الأسعار والطلبات التجارية",
+termSec2Item1: "إرسال استفسار إلكتروني أو نموذج 'طلب عرض سعر' لا يُعد عقد توريد ملزماً إلا بعد إصدار عرض سعر تجاري رسمي واعتماده من الطرفين.",
+termSec2Item2: "تعتمد الأسعار والحد الأدنى لكميات الطلب (MOQ) وجداول التسليم على توفر المواد الخام ومدة التصنيع ومتطلبات موقع التسليم.",
+termSec2Item3: "يتم تقديم الاعتمادات الفنية الرسمية وشهادات المطابقة عند طلبات المناقصات أو أوامر الشراء الرسمية.",
+termSec3Title: "3. الملكية الفكرية",
+termSec3Desc: "جميع محتويات الموقع، بما في ذلك اسم العلامة التجارية روافد الخليج والشعارات وتصميمات الكتالوج والنصوص والرسومات، هي ملكية حصرية لروافد الخليج للحلول التسويقية أو المصانع الشريكة لها، ولا يجوز نسخها دون إذن كتابي مسبق.",
+termSec4Title: "4. حدود المسؤولية",
+termSec4Desc: "على الرغم من حرصنا على دقة وتحديث جميع البيانات الفنية ومواصفات الكتالوج، لا تتحمل روافد الخليج أي مسؤولية عن الأضرار غير المباشرة الناتجة عن الاعتماد على المواصفات الأولية بالموقع دون استشارة هندسية رسمية.",
+termSec5Title: "5. التعديلات والقانون الحاكم",
+termSec5Desc: "نحتفظ بالحق في تحديث هذه الشروط والأحكام في أي وقت دون إشعار مسبق. تخضع الاتفاقيات التجارية واستخدام الموقع للأنظمة واللوائح التجارية المعمول بها في نطاق عملنا.",
+
+
+
+
+
+
+    legalBadge: "الشؤون القانونية والامتثال",
+privacyTitle: "سياسة الخصوصية",
+privacyUpdated: "آخر تحديث: نوفمبر 2026",
+privacyIntro: "في روافد الخليج للحلول التسويقية، نحترم خصوصية شركائنا من الشركات والأمانات والبلديات والجهات الحكومية. توضح سياسة الخصوصية هذه كيفية جمع واستخدام وحماية المعلومات المقدمة عبر موقعنا الإلكتروني.",
+privSec1Title: "1. المعلومات التي نجمعها",
+privSec1Desc: "عند طلب عرض سعر أو إرسال نموذج استشارة فنية أو الاشتراك في تحديثات الكتالوج، قد نجمع الاسم الكامل، اسم الجهة أو الشركة، البريد الإلكتروني الرسمي، رقم الهاتف أو الواتساب، ومواصفات المشروع.",
+privSec2Title: "2. كيف نستخدم معلوماتكم",
+privSec2Item1: "إعداد عروض أسعار دقيقة، ونشرات مواصفات فنية، ومقترحات توريد لمشاريعكم.",
+privSec2Item2: "تنسيق الخدمات اللوجستية والتسليم والاستشارات الفنية مع المصانع الشريكة لنا.",
+privSec2Item3: "إرسال تحديثات حول معدات النظافة البلدية والبتروكيماويات الإنشائية ومواد البناء الخام عند الاشتراك.",
+privSec3Title: "3. مشاركة البيانات والسرية",
+privSec3Desc: "نحن لا نبيع أو نؤجر أو نتاجر ببيانات التواصل أو بيانات مشاريعكم مع أي أطراف خارجية. تتم مشاركة المعلومات حصرياً مع شركائنا المعتمدين من المصانع وفرق الإمداد لتنفيذ طلباتكم.",
+privSec4Title: "4. أمن البيانات والاحتفاظ بها",
+privSec4Desc: "نطبق إجراءات حماية إدارية وتقنية لحماية استفساراتكم التجارية من الوصول غير المصرح به، ونحتفظ بالسجلات فقط للمدة اللازمة لدعم المناقصات وعقود التوريد الجارية.",
+privSec5Title: "5. حقوقكم والتواصل معنا",
+privSec5Desc: "يمكنكم طلب الاطلاع على بيانات التواصل الخاصة بكم أو تصحيحها أو حذفها من سجلاتنا في أي وقت عبر التواصل معنا من خلال الموقع أو البريد الإلكتروني الرسمي.",
+
+
+
+
+
+
+    heroBadge: "شريك معتمد لأكبر المصانع العالمية (ISO 9001)",
+    heroTitle: "حلول متكاملة لمشاريع المدن والإنشاءات",
+    heroDesc: "نسوّق ونورّد أكثر من 90 منتجاً متخصصاً في معدات نظافة المدن، البتروكيماويات الإنشائية، ومواد البناء الأولية، بالشراكة مع كبرى المصانع في الخليج وشمال شرق إفريقيا.",
+    exploreBtn: "استكشف منتجاتنا",
+    contactHeroBtn: "تواصل معنا",
+    quickContactTitle: "اطلب عرض سعر أو استشارة مجانية",
+    statProducts: "منتج متخصص",
+    statYears: "سنة من الخبرة (منذ 2014)",
+    statQuality: "مطابقة للمواصفات العالمية",
+    statSupport: "دعم واستشارات مجانية",
+    aboutBadge: "لماذا روافد الخليج؟",
+    aboutTitle: "نربط كبرى المصانع بمشاريع التنمية العمرانية",
+    aboutDesc1: "منذ انطلاقتنا عام 2014، عملنا يداً بيد مع نخبة من المصانع المعتمدة وفق أعلى المواصفات العالمية لتوفير حلول ذات قيمة عالية تخدم أمانات المدن، البلديات، ووزارات الإسكان والمواصلات.",
+    aboutDesc2: "سواء كنت تبحث عن تجهيزات النظافة الأساسية للمدن أو المواد البتروكيماوية ومواد البناء للمشاريع السكنية والمدنية، يضمن لك فريقنا سهولة التوريد والاستشارات الفنية المتكاملة.",
+    browseCatalogBtn: "تصفح الكتالوج الكامل",
+    catSectionTitle: "مجالات تخصصنا الرئيسية",
+    catSectionSub: "استكشف خطوط التوريد والتسويق المتخصصة لدينا",
+    cat1Title: "معدات ومنتجات نظافة المدن",
+    cat1Desc: "حلول متكاملة للحفاظ على نظافة الأحياء والمرافق العامة وفق أحدث المعايير العالمية.",
+    cat2Title: "المواد البتروكيماوية المتخصصة",
+    cat2Desc: "منتجات بتروكيماوية عالية الأداء مخصصة لقطاع الإنشاءات وتطوير البنية التحتية.",
+    cat3Title: "مواد البناء الأولية",
+    cat3Desc: "توريدات موثوقة ومطابقة للمواصفات للمشاريع السكنية والمدنية الكبرى.",
+    viewCategoryBtn: "عرض القسم",
+    home: "الرئيسية",
+    tour: "قطاعاتنا",
+    products: "المنتجات ▾",
+    about: "من نحن",
+    contact: "تواصل معنا",
+    getCall: "اطلب مكالمة",
+    catalogTitle: "منتجاتنا",
+    searchPlaceholder: "ابحث في أكثر من 90 منتج...",
+    allCategories: "جميع الفئات",
+    viewSpecs: "عرض المواصفات",
+    backToCatalog: "→ العودة إلى المنتجات",
+    requestQuote: "اطلب عرض سعر",
+    brandSmall: "استشارات وتوريدات المشاريع",
+    bannerTitle: "شريكك الموثوق لحلول المدن والإنشاءات",
+    bannerDesc: "ندعم أمانات المدن، البلديات، الوزارات، وشركات المقاولات الكبرى بأحدث المعدات والبتروكيماويات المتخصصة والاستشارات الفنية المجانية منذ عام 2014.",
+    footerAbout: "نقدم حلول تسويق وتوريد متكاملة لمعدات نظافة المدن والبتروكيماويات ومواد البناء بالشراكة مع كبرى المصانع المعتمدة في الخليج وشمال شرق إفريقيا.",
+    colCompany: "الشركة",
+    colImportant: "روابط هامة",
+    joinTitle: "انضم إلينا",
+    joinDesc: "اشترك في نشرتنا البريدية ليصلك كل جديد عن الكتالوج.",
+    sendBtn: "إرسال",
+    langBtn: "English"
+  }
+};
+
+let currentLang = localStorage.getItem("lang") || "en";
+
+async function loadComponents() {
+  const navBox = document.getElementById("navbar-placeholder");
+  const footerBox = document.getElementById("footer-placeholder");
+
+  if (navBox && !navBox.innerHTML.trim()) {
+    const navRes = await fetch("components/navbar.html");
+    navBox.innerHTML = await navRes.text();
+  }
+  if (footerBox && !footerBox.innerHTML.trim()) {
+    const footerRes = await fetch("components/footer.html");
+    footerBox.innerHTML = await footerRes.text();
+  }
+}
+
+function applyLanguage() {
+  const t = uiText[currentLang];
+  document.documentElement.lang = currentLang;
+  document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+
+  document.querySelectorAll("[data-i18n]").forEach(el => {
+    const key = el.getAttribute("data-i18n");
+    if (t[key]) el.textContent = t[key];
+  });
+
+  const searchInput = document.getElementById("searchInput");
+  if (searchInput) searchInput.placeholder = t.searchPlaceholder;
+
+  const langBtn = document.getElementById("langToggle");
+  if (langBtn) langBtn.textContent = t.langBtn;
+}
+
+async function initPage() {
+  await loadComponents();
+  applyLanguage();
+
+  // Mobile hamburger menu toggle
+  const menuToggle = document.getElementById("menuToggle");
+  const navMenu = document.getElementById("navMenu");
+  if (menuToggle && navMenu) {
+    menuToggle.onclick = () => navMenu.classList.toggle("active");
+  }
+
+  // Language toggle button
+  const langBtn = document.getElementById("langToggle");
+  if (langBtn) {
+    langBtn.onclick = () => {
+      currentLang = currentLang === "en" ? "ar" : "en";
+      localStorage.setItem("lang", currentLang);
+      initPage();
+    };
+  }
+
+  const response = await fetch("data/products.json");
+  const products = await response.json();
+  const t = uiText[currentLang];
+
+  const grid = document.getElementById("productGrid");
+  const detailContainer = document.getElementById("productDetail");
+
+  // 1. Catalog Page (products.html)
+  if (grid) {
+    const searchInput = document.getElementById("searchInput");
+    const categoryFilter = document.getElementById("categoryFilter");
+
+    categoryFilter.innerHTML = `<option value="all">${t.allCategories}</option>`;
+    const categories = [...new Set(products.map(p => p[currentLang].category))];
+    categories.forEach(cat => {
+      const opt = document.createElement("option");
+      opt.value = cat;
+      opt.textContent = cat;
+      categoryFilter.appendChild(opt);
+    });
+
+    function render(items) {
+      grid.innerHTML = items.map(p => {
+        const data = p[currentLang];
+        return `
+          <div class="card">
+            <img src="${p.image}" alt="${data.name}" loading="lazy">
+            <div class="card-body">
+              <span class="badge">${data.category}</span>
+              <h3>${data.name}</h3>
+              <p>${data.summary}</p>
+              <a href="product.html?id=${p.id}" class="btn">${t.viewSpecs}</a>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function filterProducts() {
+      const term = searchInput.value.toLowerCase();
+      const cat = categoryFilter.value;
+      const filtered = products.filter(p => {
+        const data = p[currentLang];
+        const matchesTerm = data.name.toLowerCase().includes(term) || data.summary.toLowerCase().includes(term);
+        const matchesCat = cat === "all" || data.category === cat;
+        return matchesTerm && matchesCat;
+      });
+      render(filtered);
+    }
+
+    searchInput.oninput = filterProducts;
+    categoryFilter.onchange = filterProducts;
+    render(products);
+  }
+
+  // 2. Single Product Page (product.html)
+  if (detailContainer) {
+    const params = new URLSearchParams(window.location.search);
+    const id = params.get("id");
+    const product = products.find(p => p.id === id) || products[0];
+    const data = product[currentLang];
+
+    const specRows = Object.entries(data.specs)
+      .map(([key, val]) => `<tr><th>${key}</th><td>${val}</td></tr>`)
+      .join("");
+
+    detailContainer.innerHTML = `
+      <a href="products.html" style="display:inline-block;margin-bottom:1rem;">${t.backToCatalog}</a>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:start;">
+        <img src="${product.image}" alt="${data.name}" style="width:100%;border-radius:10px;">
+        <div>
+          <span class="badge">${data.category}</span>
+          <h1>${data.name}</h1>
+          <p style="margin:1rem 0;color:#475569;">${data.summary}</p>
+          <table class="spec-table">${specRows}</table>
+          <a href="mailto:sales@yourfactory.com?subject=Quote Request: ${encodeURIComponent(data.name)}" class="btn">${t.requestQuote}</a>
+        </div>
+      </div>
+    `;
+  }
+}
+
+initPage();
