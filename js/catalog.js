@@ -745,7 +745,12 @@ async function initPage() {
       .join("");
 
     detailContainer.innerHTML = `
-      <a href="products.html" style="display:inline-block;margin-bottom:1rem;">${t.backToCatalog}</a>
+     <a href="products.html" class="back-btn">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M5 12h14M13 5l7 7-7 7"/>
+  </svg>
+  <span>${currentLang === 'ar' ? 'العودة إلى المنتجات' : 'Back to Products'}</span>
+</a>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:start;">
         <img src="${product.image}" alt="${data.name}" style="width:100%;border-radius:10px;">
         <div>
