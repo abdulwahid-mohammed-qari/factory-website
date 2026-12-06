@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home | Rawafed Al-Khaleej — Urban & Construction Solutions</title>
+  <title data-i18n="titleHome">Home | Rawafed Al-Khaleej — Urban &amp; Construction Solutions</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,7 +20,7 @@
         </p>
         <div class="hero-buttons">
           <a href="products.html" class="cta-btn" data-i18n="exploreBtn">Explore Our Products</a>
-         <a href="contact.html" class="outline-btn" data-i18n="contactHeroBtn">Get in Touch</a>
+         <a href="contact.html#contactForm" class="outline-btn" data-i18n="contactHeroBtn">Get in Touch</a>
         </div>
       </div>
 
@@ -28,11 +28,12 @@
       <div class="hero-card" id="contact">
         <small data-i18n="brandSmall">PROJECT CONSULTATIONS & SUPPLIES</small>
         <h3 data-i18n="quickContactTitle">Request a Quote or Free Consultation</h3>
-        <form onsubmit="event.preventDefault(); alert('Request sent! Our team will contact you shortly.');">
-          <input type="text" id="contactName" placeholder="Full Name / Entity or Company" required>
-          <input type="tel" id="contactPhone" placeholder="Phone / WhatsApp Number" required>
-          <textarea id="contactMsg" rows="3" placeholder="Tell us which products or quantities you need..."></textarea>
+        <form id="quickContactForm">
+          <input type="text" id="contactName" name="name" data-i18n-placeholder="formNamePlaceholder" placeholder="Full Name / Entity or Company" required>
+          <input type="tel" id="contactPhone" name="phone" data-i18n-placeholder="formPhonePlaceholder" placeholder="Phone / WhatsApp Number" required>
+          <textarea id="contactMsg" name="message" rows="3" data-i18n-placeholder="formMessagePlaceholder" placeholder="Tell us which products or quantities you need..."></textarea>
           <button type="submit" class="cta-btn full-width" data-i18n="sendBtn">Send</button>
+          <p class="form-status" id="quickContactStatus" role="status" aria-live="polite" hidden></p>
         </form>
       </div>
     </div>

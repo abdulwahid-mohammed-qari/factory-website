@@ -3,72 +3,25 @@
     "id": "prod-001",
     "image": "https://placehold.co/600x400?text=Steel+Valve+DN100",
     "en": {
-      "name": "Industrial Steel Valve DN100",
-      "category": "Valves",
-      "summary": "Heavy-duty cast steel gate valve for high-pressure pipelines.",
+      "name": "   ",
+      "category": "",
+      "summary": "",
       "specs": {
-        "Material": "Carbon Steel WCB",
-        "Pressure Rating": "PN16 / Class 150",
-        "Temperature": "-29°C to 425°C"
+        "Material": "",
+        "Pressure Rating": "",
+        "Temperature": ""
       }
     },
     "ar": {
-      "name": "صمام فولاذي صناعي DN100",
-      "category": "صمامات",
-      "summary": "صمام بوابة من الفولاذ المصبوب للخدمة الشاقة لخطوط الأنابيب عالية الضغط.",
+      "name": "  ",
+      "category": "",
+      "summary": "  ",
       "specs": {
-        "المادة": "فولاذ كربوني WCB",
-        "تصنيف الضغط": "PN16 / Class 150",
-        "درجة الحرارة": "-29°C إلى 425°C"
-      }
-    }
-  },
-  {
-    "id": "prod-002",
-    "image": "https://placehold.co/600x400?text=Galvanized+Pipe",
-    "en": {
-      "name": "Galvanized Steel Pipe 6m",
-      "category": "Pipes",
-      "summary": "Corrosion-resistant hot-dip galvanized structural pipe.",
-      "specs": {
-        "Diameter": "4 Inch (114.3 mm)",
-        "Wall Thickness": "4.5 mm",
-        "Standard": "ASTM A53"
-      }
-    },
-    "ar": {
-      "name": "أنبوب فولاذي مجلفن 6 متر",
-      "category": "أنابيب",
-      "summary": "أنبوب هيكلي مجلفن بالغمس الساخن مقاوم للتآكل.",
-      "specs": {
-        "القطر": "4 بوصة (114.3 مم)",
-        "سمك الجدار": "4.5 مم",
-        "المعيار القياسي": "ASTM A53"
-      }
-    }
-  },
-  {
-    "id": "prod-003",
-    "image": "https://placehold.co/600x400?text=Steel+Flange",
-    "en": {
-      "name": "Reinforced Steel Flange",
-      "category": "Fittings",
-      "summary": "Precision-machined weld neck flange for industrial piping.",
-      "specs": {
-        "Material": "Stainless Steel 304",
-        "Size": "DN50 - DN300",
-        "Finish": "Anti-rust oil coating"
-      }
-    },
-    "ar": {
-      "name": "شفة فولاذية مقواة (فلانشة)",
-      "category": "وصلات",
-      "summary": "شفة عنق لحام مصنعة بدقة لأنظمة الأنابيب الصناعية.",
-      "specs": {
-        "المادة": "فولاذ مقاوم للصدأ 304",
-        "المقاس": "DN50 - DN300",
-        "التشطيب": "طلاء زيت مقاوم للصدأ"
+        "المادة": "",
+        "تصنيف الضغط": "",
+        "درجة الحرارة": " "
       }
     }
   }
+
 ]

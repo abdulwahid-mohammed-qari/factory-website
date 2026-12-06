@@ -3,6 +3,26 @@ const uiText = {
     contactBadge: "DIRECT CHANNELS",
 contactPageTitle: "Contact Our Sales & Technical Teams",
 contactPageSub: "Reach out directly via WhatsApp or official email for tenders, quotations, and technical consultations.",
+    titleHome: "Home | Rawafed Al-Khaleej — Urban & Construction Solutions",
+    titleProducts: "Products Catalog | Rawafed Al-Khaleej",
+    titleProduct: "Product Details | Rawafed Al-Khaleej",
+    titleContact: "Contact Us | Rawafed Al-Khaleej",
+    titleCompanyProfile: "Company Profile | Rawafed Al-Khaleej",
+    titleCareers: "Careers | Rawafed Al-Khaleej",
+    titleFAQ: "FAQ | Rawafed Al-Khaleej",
+    titlePrivacyPolicy: "Privacy Policy | Rawafed Al-Khaleej",
+    titleTerms: "Terms & Conditions | Rawafed Al-Khaleej",
+    navAllProducts: "All Products",
+    navValves: "Valves",
+    navPipes: "Pipes & Fittings",
+    whatsappLabel: "WhatsApp:",
+    emailLabel: "Email:",
+    contactEmailLink: "Email us",
+    navBrandTagline: "MARKETING SOLUTIONS",
+    footerBrandTagline: "INDUSTRIAL SOLUTIONS",
+    socialFacebook: "Facebook",
+    socialLinkedIn: "LinkedIn",
+    socialYouTube: "YouTube",
 dept1Badge: "MUNICIPAL & GOVERNMENT TENDERS",
 dept1Title: "Government & Municipalities Desk",
 dept1Desc: "For city secretariats (Amanat), municipalities, and ministry supply inquiries.",
@@ -173,12 +193,63 @@ privSec5Desc: "You may request access to, correction of, or deletion of your con
     joinTitle: "Join Us",
     joinDesc: "Subscribe to our newsletter with your email for catalog updates.",
     sendBtn: "Send",
+    sendViaWhatsApp: "Send via WhatsApp",
+    sendViaEmail: "Send via Email",
+    contactFormTitle: "Send Us a Message",
+    contactFormDesc: "Share your contact details and inquiry; we will prepare a message for WhatsApp.",
+    formNamePlaceholder: "Full Name / Entity or Company",
+    formEmailPlaceholder: "Email Address",
+    formPhonePlaceholder: "Phone / WhatsApp Number",
+    formMessagePlaceholder: "Tell us which products or quantities you need...",
+    whatsappNameLabel: "Name",
+    whatsappEmailLabel: "Email",
+    whatsappPhoneLabel: "Phone",
+    whatsappMessageLabel: "Message",
+    whatsappDefaultMessage: "I would like to request a quote or consultation.",
+    whatsappDraftReady: "Your WhatsApp message is ready in a new tab.",
+    productInquiryMessage: "Hello, I am interested in {product}.\nName: [Your name]\nPhone: [Your phone]\nPlease send me details and a quotation.",
+    contactEmailSubject: "Website inquiry",
+    contactSubmitSuccess: "Thank you. Your message has been sent.",
+    contactSubmitError: "We could not send your message. Please try WhatsApp or email instead.",
+    emailDraftOpened: "Your email app is opening with your message.",
+    careerEmailSubject: "Career application",
+    applicationEmailOpened: "Your email app is opening with your application details.",
+    newsletterEmailSubject: "Newsletter subscription",
+    newsletterEmailBody: "Please add this address to the Rawafed Al-Khaleej newsletter:",
+    newsletterEmailOpened: "Your email app is opening with your subscription request.",
+    selectPosition: "Select Position",
+    generalApplication: "General Application",
+    cvLinkPlaceholder: "Link to CV / LinkedIn Profile (Optional)",
+    careerSummaryPlaceholder: "Brief summary of your experience...",
+    menuAriaLabel: "Toggle navigation menu",
+    categoryAriaLabel: "Product category",
+    copyright: "All rights reserved © 2026",
     langBtn: "العربية"
   },
   ar: {
     contactBadge: "قنوات التواصل المباشر",
 contactPageTitle: "تواصل مع فرق المبيعات والدعم الفني",
 contactPageSub: "تواصل معنا مباشرة عبر الواتساب أو البريد الإلكتروني الرسمي للمناقصات وعروض الأسعار والاستشارات الفنية.",
+titleHome: "الرئيسية | روافد الخليج — حلول المدن والإنشاءات",
+titleProducts: "كتالوج المنتجات | روافد الخليج",
+titleProduct: "تفاصيل المنتج | روافد الخليج",
+titleContact: "تواصل معنا | روافد الخليج",
+titleCompanyProfile: "الملف التعريفي للشركة | روافد الخليج",
+titleCareers: "الوظائف | روافد الخليج",
+titleFAQ: "الأسئلة الشائعة | روافد الخليج",
+titlePrivacyPolicy: "سياسة الخصوصية | روافد الخليج",
+titleTerms: "الشروط والأحكام | روافد الخليج",
+navAllProducts: "جميع المنتجات",
+navValves: "الصمامات",
+navPipes: "الأنابيب والوصلات",
+whatsappLabel: "واتساب:",
+emailLabel: "البريد الإلكتروني:",
+contactEmailLink: "راسلنا عبر البريد الإلكتروني",
+navBrandTagline: "الحلول التسويقية",
+footerBrandTagline: "الحلول الصناعية",
+socialFacebook: "فيسبوك",
+socialLinkedIn: "لينكدإن",
+socialYouTube: "يوتيوب",
 dept1Badge: "المناقصات الحكومية والبلديات",
 dept1Title: "قسم الأمانات والجهات الحكومية",
 dept1Desc: "لاستفسارات الأمانات والبلديات ووزارات الإسكان والنقل وتوريد معدات النظافة.",
@@ -350,22 +421,56 @@ privSec5Desc: "يمكنكم طلب الاطلاع على بيانات التوا
     joinTitle: "انضم إلينا",
     joinDesc: "اشترك في نشرتنا البريدية ليصلك كل جديد عن الكتالوج.",
     sendBtn: "إرسال",
+    sendViaWhatsApp: "إرسال عبر واتساب",
+    sendViaEmail: "إرسال عبر البريد الإلكتروني",
+    contactFormTitle: "أرسل لنا رسالة",
+    contactFormDesc: "أدخل بيانات التواصل واستفسارك، وسنجهز رسالة لإرسالها عبر واتساب.",
+    formNamePlaceholder: "الاسم الكامل / الجهة أو الشركة",
+    formEmailPlaceholder: "البريد الإلكتروني",
+    formPhonePlaceholder: "رقم الهاتف / واتساب",
+    formMessagePlaceholder: "أخبرنا بالمنتجات أو الكميات المطلوبة...",
+    whatsappNameLabel: "الاسم",
+    whatsappEmailLabel: "البريد الإلكتروني",
+    whatsappPhoneLabel: "الهاتف",
+    whatsappMessageLabel: "الرسالة",
+    whatsappDefaultMessage: "أرغب في طلب عرض سعر أو استشارة.",
+    whatsappDraftReady: "رسالة واتساب جاهزة في علامة تبويب جديدة.",
+    productInquiryMessage: "مرحباً، أنا مهتم بـ {product}.\nالاسم: [اسمك]\nالهاتف: [رقم هاتفك]\nيرجى إرسال التفاصيل وعرض السعر.",
+    contactEmailSubject: "استفسار من الموقع",
+    contactSubmitSuccess: "شكراً لكم. تم إرسال رسالتكم.",
+    contactSubmitError: "تعذر إرسال الرسالة. يرجى المحاولة عبر واتساب أو البريد الإلكتروني.",
+    emailDraftOpened: "جارٍ فتح تطبيق البريد الإلكتروني مع رسالتك.",
+    careerEmailSubject: "طلب توظيف",
+    applicationEmailOpened: "جارٍ فتح تطبيق البريد الإلكتروني مع تفاصيل طلب التوظيف.",
+    newsletterEmailSubject: "الاشتراك في النشرة البريدية",
+    newsletterEmailBody: "يرجى إضافة هذا العنوان إلى النشرة البريدية لروافد الخليج:",
+    newsletterEmailOpened: "جارٍ فتح تطبيق البريد الإلكتروني مع طلب الاشتراك.",
+    selectPosition: "اختر الوظيفة",
+    generalApplication: "طلب عام",
+    cvLinkPlaceholder: "رابط السيرة الذاتية أو الموقع المهني (اختياري)",
+    careerSummaryPlaceholder: "ملخص موجز عن خبراتك...",
+    menuAriaLabel: "فتح أو إغلاق قائمة التنقل",
+    categoryAriaLabel: "فئة المنتج",
+    copyright: "جميع الحقوق محفوظة © 2026",
     langBtn: "English"
   }
 };
 
 let currentLang = localStorage.getItem("lang") || "en";
+const WHATSAPP_NUMBER = "201000218460";
+const COMPANY_EMAIL = "ababab11a@gmail.com";
+const WEB3FORMS_ACCESS_KEY = "";
 
 async function loadComponents() {
   const navBox = document.getElementById("navbar-placeholder");
   const footerBox = document.getElementById("footer-placeholder");
 
   if (navBox && !navBox.innerHTML.trim()) {
-    const navRes = await fetch("components/navbar.html");
+    const navRes = await fetch("components/navbar.html", { cache: "no-cache" });
     navBox.innerHTML = await navRes.text();
   }
   if (footerBox && !footerBox.innerHTML.trim()) {
-    const footerRes = await fetch("components/footer.html");
+    const footerRes = await fetch("components/footer.html", { cache: "no-cache" });
     footerBox.innerHTML = await footerRes.text();
   }
 }
@@ -380,28 +485,191 @@ function applyLanguage() {
     if (t[key]) el.textContent = t[key];
   });
 
-  const searchInput = document.getElementById("searchInput");
-  if (searchInput) searchInput.placeholder = t.searchPlaceholder;
+  document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
+    const key = el.getAttribute("data-i18n-placeholder");
+    if (t[key]) el.placeholder = t[key];
+  });
+
+  document.querySelectorAll("[data-i18n-aria-label]").forEach(el => {
+    const key = el.getAttribute("data-i18n-aria-label");
+    if (t[key]) el.setAttribute("aria-label", t[key]);
+  });
 
   const langBtn = document.getElementById("langToggle");
   if (langBtn) langBtn.textContent = t.langBtn;
 }
 
+function getFormValues(form) {
+  const formData = new FormData(form);
+  const values = {};
+  formData.forEach((value, key) => {
+    values[key] = String(value).trim();
+  });
+  return values;
+}
+
+function formatWhatsAppMessage(values) {
+  const t = uiText[currentLang];
+  const lines = [];
+
+  if (values.name) lines.push(`${t.whatsappNameLabel}: ${values.name}`);
+  if (values.phone) lines.push(`${t.whatsappPhoneLabel}: ${values.phone}`);
+  lines.push(`${t.whatsappMessageLabel}: ${values.message || t.whatsappDefaultMessage}`);
+  if (values.email) lines.push(`${t.whatsappEmailLabel}: ${values.email}`);
+
+  return lines.join("\n");
+}
+
+function getWhatsAppUrl(message) {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+function getMailtoUrl(subject, body) {
+  return `mailto:${COMPANY_EMAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+}
+
+function setFormStatus(statusElement, message, isError) {
+  if (!statusElement) return;
+  statusElement.textContent = message;
+  statusElement.classList.toggle("is-error", Boolean(isError));
+  statusElement.hidden = false;
+}
+
+function initFormHandlers() {
+  const t = uiText[currentLang];
+  const quickForm = document.getElementById("quickContactForm");
+  if (quickForm) {
+    quickForm.onsubmit = event => {
+      event.preventDefault();
+      window.open(getWhatsAppUrl(formatWhatsAppMessage(getFormValues(quickForm))), "_blank", "noopener,noreferrer");
+      setFormStatus(document.getElementById("quickContactStatus"), t.whatsappDraftReady, false);
+    };
+  }
+
+  const contactForm = document.getElementById("contactForm");
+  if (contactForm) {
+    const submitButton = document.getElementById("contactSubmit");
+    const whatsappButton = document.getElementById("contactWhatsAppFallback");
+    const emailButton = document.getElementById("contactEmailFallback");
+    const status = document.getElementById("contactFormStatus");
+
+    if (submitButton) submitButton.textContent = WEB3FORMS_ACCESS_KEY ? t.sendBtn : t.sendViaWhatsApp;
+    if (whatsappButton) whatsappButton.hidden = !WEB3FORMS_ACCESS_KEY;
+
+    contactForm.onsubmit = async event => {
+      event.preventDefault();
+      const values = getFormValues(contactForm);
+
+      if (!WEB3FORMS_ACCESS_KEY) {
+        window.open(getWhatsAppUrl(formatWhatsAppMessage(values)), "_blank", "noopener,noreferrer");
+        setFormStatus(status, t.whatsappDraftReady, false);
+        return;
+      }
+
+      const payload = new FormData(contactForm);
+      payload.set("access_key", WEB3FORMS_ACCESS_KEY);
+      try {
+        const response = await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          body: payload
+        });
+        const result = await response.json();
+        if (!response.ok || !result.success) {
+          setFormStatus(status, t.contactSubmitError, true);
+          return;
+        }
+        setFormStatus(status, t.contactSubmitSuccess, false);
+        contactForm.reset();
+      } catch (error) {
+        setFormStatus(status, t.contactSubmitError, true);
+      }
+    };
+
+    if (whatsappButton) {
+      whatsappButton.onclick = () => {
+        if (!contactForm.reportValidity()) return;
+        window.open(getWhatsAppUrl(formatWhatsAppMessage(getFormValues(contactForm))), "_blank", "noopener,noreferrer");
+        setFormStatus(status, t.whatsappDraftReady, false);
+      };
+    }
+
+    if (emailButton) {
+      emailButton.onclick = () => {
+        if (!contactForm.reportValidity()) return;
+        const values = getFormValues(contactForm);
+        const body = formatWhatsAppMessage(values);
+        window.location.href = getMailtoUrl(t.contactEmailSubject, body);
+        setFormStatus(status, t.emailDraftOpened, false);
+      };
+    }
+  }
+
+  const careerForm = document.getElementById("careerForm");
+  if (careerForm) {
+    careerForm.onsubmit = event => {
+      event.preventDefault();
+      const values = getFormValues(careerForm);
+      const position = careerForm.elements.namedItem("position").selectedOptions[0].textContent;
+      const body = [
+        `${t.whatsappNameLabel}: ${values.name}`,
+        `${t.whatsappEmailLabel}: ${values.email}`,
+        `${t.whatsappPhoneLabel}: ${values.phone}`,
+        `${t.selectPosition}: ${position}`,
+        `${t.cvLinkPlaceholder}: ${values.cv || "-"}`,
+        `${t.whatsappMessageLabel}: ${values.message || "-"}`
+      ].join("\n");
+      setFormStatus(document.getElementById("careerFormStatus"), t.applicationEmailOpened, false);
+      window.location.href = getMailtoUrl(`${t.careerEmailSubject}: ${position}`, body);
+    };
+  }
+
+  const newsletterForm = document.getElementById("newsletterForm");
+  if (newsletterForm) {
+    newsletterForm.onsubmit = event => {
+      event.preventDefault();
+      const values = getFormValues(newsletterForm);
+      const body = `${t.newsletterEmailBody}\n${values.email}`;
+      setFormStatus(document.getElementById("newsletterStatus"), t.newsletterEmailOpened, false);
+      window.location.href = getMailtoUrl(t.newsletterEmailSubject, body);
+    };
+  }
+}
+
 async function initPage() {
   await loadComponents();
   applyLanguage();
+  initFormHandlers();
 
   // Mobile hamburger menu toggle
   const menuToggle = document.getElementById("menuToggle");
   const navMenu = document.getElementById("navMenu");
   if (menuToggle && navMenu) {
-    menuToggle.onclick = () => navMenu.classList.toggle("active");
+    const closeMenu = () => {
+      navMenu.classList.remove("active");
+      menuToggle.setAttribute("aria-expanded", "false");
+    };
+
+    menuToggle.onclick = () => {
+      const isOpen = navMenu.classList.toggle("active");
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
+    };
+
+    navMenu.querySelectorAll("a").forEach(link => {
+      link.onclick = closeMenu;
+    });
   }
 
   // Language toggle button
   const langBtn = document.getElementById("langToggle");
   if (langBtn) {
     langBtn.onclick = () => {
+      const menuToggle = document.getElementById("menuToggle");
+      const navMenu = document.getElementById("navMenu");
+      if (menuToggle && navMenu) {
+        navMenu.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+      }
+
       currentLang = currentLang === "en" ? "ar" : "en";
       localStorage.setItem("lang", currentLang);
       initPage();
@@ -469,6 +737,8 @@ async function initPage() {
     const id = params.get("id");
     const product = products.find(p => p.id === id) || products[0];
     const data = product[currentLang];
+    const inquiryMessage = t.productInquiryMessage.replace("{product}", data.name);
+    const inquiryUrl = getWhatsAppUrl(inquiryMessage);
 
     const specRows = Object.entries(data.specs)
       .map(([key, val]) => `<tr><th>${key}</th><td>${val}</td></tr>`)
@@ -483,7 +753,7 @@ async function initPage() {
           <h1>${data.name}</h1>
           <p style="margin:1rem 0;color:#475569;">${data.summary}</p>
           <table class="spec-table">${specRows}</table>
-          <a href="mailto:sales@yourfactory.com?subject=Quote Request: ${encodeURIComponent(data.name)}" class="btn">${t.requestQuote}</a>
+          <a href="${inquiryUrl}" target="_blank" rel="noopener noreferrer" class="btn">${t.requestQuote}</a>
         </div>
       </div>
     `;

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Careers | Rawafed Al-Khaleej</title>
+  <title data-i18n="titleCareers">Careers | Rawafed Al-Khaleej</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -76,24 +76,25 @@
       <h2 style="margin-top:0;" data-i18n="applyFormTitle">Submit Your Application</h2>
       <p data-i18n="applyFormDesc">Fill out the form below and attach your CV link (Google Drive / LinkedIn) or send your resume directly to our HR email.</p>
 
-      <form class="career-form" onsubmit="event.preventDefault(); alert('Application received! Our HR team will review your profile.');">
+      <form class="career-form" id="careerForm">
         <div class="form-row">
-          <input type="text" placeholder="Full Name / الاسم الكامل" required>
-          <input type="email" placeholder="Email Address / البريد الإلكتروني" required>
+          <input type="text" name="name" data-i18n-placeholder="formNamePlaceholder" placeholder="Full Name / Entity or Company" required>
+          <input type="email" name="email" data-i18n-placeholder="formEmailPlaceholder" placeholder="Email Address" required>
         </div>
         <div class="form-row">
-          <input type="tel" placeholder="Phone / WhatsApp Number" required>
-          <select required>
-            <option value="" disabled selected>Select Position / اختر الوظيفة</option>
-            <option value="sales">B2B Technical Sales Engineer</option>
-            <option value="municipal">Municipal Equipment Specialist</option>
-            <option value="logistics">Supply Chain & Logistics Coordinator</option>
-            <option value="general">General Application / تقديم عام</option>
+          <input type="tel" name="phone" data-i18n-placeholder="formPhonePlaceholder" placeholder="Phone / WhatsApp Number" required>
+          <select name="position" required>
+            <option value="" disabled selected data-i18n="selectPosition">Select Position</option>
+            <option value="sales" data-i18n="job1Title">B2B Technical Sales Engineer</option>
+            <option value="municipal" data-i18n="job2Title">Municipal Equipment Specialist</option>
+            <option value="logistics" data-i18n="job3Title">Supply Chain &amp; Logistics Coordinator</option>
+            <option value="general" data-i18n="generalApplication">General Application</option>
           </select>
         </div>
-        <input type="url" placeholder="Link to CV / LinkedIn Profile (Optional)">
-        <textarea rows="4" placeholder="Brief summary of your experience..."></textarea>
+        <input type="url" name="cv" data-i18n-placeholder="cvLinkPlaceholder" placeholder="Link to CV / LinkedIn Profile (Optional)">
+        <textarea name="message" rows="4" data-i18n-placeholder="careerSummaryPlaceholder" placeholder="Brief summary of your experience..."></textarea>
         <button type="submit" class="cta-btn" data-i18n="submitAppBtn">Submit Application</button>
+        <p class="form-status" id="careerFormStatus" role="status" aria-live="polite" hidden></p>
       </form>
     </div>
   </main>

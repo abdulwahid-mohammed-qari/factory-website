@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Products Catalog | Factory</title>
+  <title data-i18n="titleProducts">Products Catalog | Rawafed Al-Khaleej</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -12,9 +12,9 @@
   <main class="container">
     <h1 data-i18n="catalogTitle">Our Products</h1>
     <div class="controls">
-      <input type="text" id="searchInput" placeholder="Search 90+ products...">
-      <select id="categoryFilter">
-        <option value="all">All Categories</option>
+      <input type="text" id="searchInput" data-i18n-placeholder="searchPlaceholder" placeholder="Search 90+ products...">
+      <select id="categoryFilter" data-i18n-aria-label="categoryAriaLabel" aria-label="Product category">
+        <option value="all" data-i18n="allCategories">All Categories</option>
       </select>
     </div>
 
