@@ -5,8 +5,37 @@
   font-family: system-ui, -apple-system, sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b8292f;
+}
+
 body {
-  background: #f4f6f8;
+  background-color: #f4f6f8;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(184, 41, 47, 0.045) 0%, transparent 42%),
+    radial-gradient(circle at 88% 55%, rgba(22, 34, 56, 0.055) 0%, transparent 48%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+  background-attachment: fixed;
   color: #1e293b;
   line-height: 1.6;
 }
@@ -783,6 +812,10 @@ body {
     overflow-x: hidden;
   }
 
+  body {
+    background-attachment: scroll;
+  }
+
   img,
   video,
   iframe {
@@ -1310,3 +1343,282 @@ html[dir="ltr"] .back-btn:hover {
 html[dir="ltr"] .back-btn svg {
   transform: rotate(180deg);
 }
+
+
+
+
+
+/* ===== MODERN BACKGROUND TEXTURE & MOTION ENHANCEMENTS ===== */
+
+/* 1. Architectural blueprint grid + ambient radial depth across the page */
+body {
+  background-color: #f4f6f8;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(184, 41, 47, 0.045) 0%, transparent 42%),
+    radial-gradient(circle at 88% 55%, rgba(22, 34, 56, 0.055) 0%, transparent 48%),
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px;
+  background-attachment: fixed;
+}
+
+/* 2. Animated subtle geometric glow & grid motion inside the dark Hero */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0b0f19 0%, #162238 55%, #1c1423 100%);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  background-image:
+    radial-gradient(circle at 30% 40%, rgba(184, 41, 47, 0.16), transparent 35%),
+    radial-gradient(circle at 75% 65%, rgba(37, 99, 235, 0.12), transparent 40%),
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 48px 48px, 48px 48px;
+  animation: heroDrift 22s linear infinite;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.hero-container {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes heroDrift {
+  0% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(24px, 18px, 0) rotate(1.5deg);
+  }
+  100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+}
+
+/* 3. Floating Elevated Stats Card overlapping the Hero bottom edge */
+.stats-strip {
+  max-width: 1200px;
+  margin: -2.2rem auto 1rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  box-shadow: 0 14px 35px rgba(15, 23, 42, 0.08);
+  position: relative;
+  z-index: 10;
+}
+
+.stat-item {
+  padding: 0.5rem;
+  border-radius: 10px;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.stat-item:hover {
+  transform: translateY(-3px);
+  background: rgba(248, 250, 252, 0.9);
+}
+
+/* 4. Elevated White Surface Card for the About / Split Section */
+.split-section {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  border-radius: 16px;
+  padding: 2.5rem;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.04);
+}
+
+@media (max-width: 900px) {
+  .stats-strip {
+    margin: -1.25rem 5% 1rem;
+  }
+
+  .split-section {
+    padding: 1.5rem;
+  }
+}
+
+
+
+
+
+
+/* ===== UNIFIED BRAND BUTTONS, SECTOR CARDS & PAGINATION ===== */
+.btn {
+  background: #121622;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.btn:hover {
+  background: #b8292f;
+}
+
+.stats-strip {
+  border-top: 3px solid #b8292f;
+}
+
+.nav-links a.active-link {
+  color: #fff;
+  border-bottom: 2px solid #b8292f;
+  padding-bottom: 0.25rem;
+}
+
+/* Core Sectors Grid & Cards on index.html */
+.sectors-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.75rem;
+}
+
+.sector-card {
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.sector-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.1);
+}
+
+.sector-card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.sector-card-body h3 {
+  font-size: 1.2rem;
+  color: #121622;
+  margin-bottom: 0.65rem;
+}
+
+.sector-card-body p {
+  color: #64748b;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin-bottom: 1.4rem;
+  flex-grow: 1;
+}
+
+/* Catalog Pagination Bar on products.html */
+#paginationBar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 2.25rem 0 1rem;
+}
+
+#paginationBar button {
+  min-width: 38px;
+  height: 38px;
+  padding: 0 0.75rem;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #1e293b;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+#paginationBar button:hover:not(:disabled) {
+  border-color: #b8292f;
+  color: #b8292f;
+}
+
+#paginationBar button.active,
+#paginationBar button[aria-current="page"] {
+  background: #b8292f;
+  border-color: #b8292f;
+  color: #fff;
+}
+
+#paginationBar button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+
+/* ===== PRODUCT DETAIL VIEW (product.html) ===== */
+.product-detail-card {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border: 1px solid #e2e8f0;
+  border-top: 3px solid #b8292f;
+  border-radius: 14px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.product-gallery-main {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.product-gallery-main img {
+  max-height: 360px;
+  width: auto;
+  object-fit: contain;
+}
+
+.product-thumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.85rem;
+}
+
+.product-thumbs img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+  background: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.3rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.product-thumbs img:hover,
+.product-thumbs img.active {
+  border-color: #b8292f;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .product-detail-card {
+    grid-template-columns: 1fr;
+    padding: 1.35rem;
+    gap: 1.5rem;
+  }
+}
+
+
