@@ -15,6 +15,23 @@ let componentsLoaded = false;
    ========================================================================== */
 const uiText = {
   en: {
+// Catalog & Product Details
+    catalogTitle: "Our Products",
+    searchPlaceholder: "Search 300+ products...",
+    allCategories: "All Categories",
+    categoryAriaLabel: "Product category",
+    viewSpecs: "View Specifications",
+    backToCatalog: "Back to Products",
+    requestQuote: "Request a Quote",
+    prevPage: "Previous",
+    nextPage: "Next",
+    showingResults: "Showing {start}–{end} of {total} products",
+    noProductsFound: "No products match your search.",
+
+
+
+
+
     // Page Titles
     titleHome: "Home | Rawafed Al-Khaleej — Urban & Construction Solutions",
     titleProducts: "Products Catalog | Rawafed Al-Khaleej",
@@ -60,7 +77,7 @@ const uiText = {
     // Home Page
     heroBadge: "Certified Partner for Leading Global Factories (ISO 9001)",
     heroTitle: "Integrated Solutions for Urban & Construction Projects",
-    heroDesc: "We market and supply over 90 specialized products in municipal cleaning equipment, construction petrochemicals, and raw building materials, in partnership with major factories across the Gulf and Northeast Africa.",
+    heroDesc: "We market and supply over 300 specialized products in municipal cleaning equipment, construction petrochemicals, and raw building materials, in partnership with major factories across the Gulf and Northeast Africa.",
     exploreBtn: "Explore Our Products",
     contactHeroBtn: "Get in Touch",
     quickContactTitle: "Request a Quote or Free Consultation",
@@ -87,7 +104,7 @@ const uiText = {
 
     // Catalog & Product Details
     catalogTitle: "Our Products",
-    searchPlaceholder: "Search 90+ products...",
+    searchPlaceholder: "Search 300+ products...",
     allCategories: "All Categories",
     categoryAriaLabel: "Product category",
     viewSpecs: "View Specifications",
@@ -146,7 +163,7 @@ const uiText = {
     printProfileBtn: "Download / Print PDF",
     profWhoTitle: "Who We Are",
     profWhoDesc1: "Founded in 2014, Rawafed Al-Khaleej Marketing Solutions operates as a strategic marketing, technical consultation, and supply partner representing internationally certified factories across the Gulf and Northeast Africa.",
-    profWhoDesc2: "We bridge the gap between global manufacturing excellence and large-scale public and private development—serving city secretariats (Amanat), municipalities, ministries of housing and transportation, and tier-one contractors with over 90 specialized industrial products.",
+    profWhoDesc2: "We bridge the gap between global manufacturing excellence and large-scale public and private development—serving city secretariats (Amanat), municipalities, ministries of housing and transportation, and tier-one contractors with over 300 specialized industrial products.",
     profVisionTitle: "Vision & Mission",
     profVisionItem: "Our Vision: To be the premier regional supply and engineering partner driving modern urban infrastructure, sustainable municipal operations, and high-durability construction across the Gulf and Northeast Africa.",
     profMissionItem: "Our Mission: Delivering ISO-certified equipment and materials on schedule, backed by transparent technical submittals, competitive factory-direct pricing, and continuous field support.",
@@ -236,6 +253,23 @@ const uiText = {
   },
 
   ar: {
+// Catalog & Product Details
+    catalogTitle: "منتجاتنا",
+    searchPlaceholder: "ابحث في أكثر من 300 منتج...",
+    allCategories: "جميع الفئات",
+    categoryAriaLabel: "فئة المنتج",
+    viewSpecs: "عرض المواصفات",
+    backToCatalog: "العودة إلى المنتجات",
+    requestQuote: "اطلب عرض سعر",
+    prevPage: "السابق",
+    nextPage: "التالي",
+    showingResults: "عرض {start}–{end} من أصل {total} منتج",
+    noProductsFound: "لا توجد منتجات مطابقة لبحثك.",
+
+
+
+
+
     // Page Titles
     titleHome: "الرئيسية | روافد الخليج — حلول المدن والإنشاءات",
     titleProducts: "كتالوج المنتجات | روافد الخليج",
@@ -281,7 +315,7 @@ const uiText = {
     // Home Page
     heroBadge: "شريك معتمد لأكبر المصانع العالمية (ISO 9001)",
     heroTitle: "حلول متكاملة لمشاريع المدن والإنشاءات",
-    heroDesc: "نسوّق ونورّد أكثر من 90 منتجاً متخصصاً في معدات نظافة المدن، البتروكيماويات الإنشائية، ومواد البناء الأولية، بالشراكة مع كبرى المصانع في الخليج وشمال شرق إفريقيا.",
+    heroDesc: "نسوّق ونورّد أكثر من 300 منتجاً متخصصاً في معدات نظافة المدن، البتروكيماويات الإنشائية، ومواد البناء الأولية، بالشراكة مع كبرى المصانع في الخليج وشمال شرق إفريقيا.",
     exploreBtn: "استكشف منتجاتنا",
     contactHeroBtn: "تواصل معنا",
     quickContactTitle: "اطلب عرض سعر أو استشارة مجانية",
@@ -308,7 +342,7 @@ const uiText = {
 
     // Catalog & Product Details
     catalogTitle: "منتجاتنا",
-    searchPlaceholder: "ابحث في أكثر من 90 منتج...",
+    searchPlaceholder: "ابحث في أكثر من 300 منتج...",
     allCategories: "جميع الفئات",
     categoryAriaLabel: "فئة المنتج",
     viewSpecs: "عرض المواصفات",
@@ -367,7 +401,7 @@ const uiText = {
     printProfileBtn: "تحميل / طباعة PDF",
     profWhoTitle: "من نحن",
     profWhoDesc1: "تأسست روافد الخليج للحلول التسويقية عام 2014 كشريك استراتيجي للتسويق والاستشارات الفنية والتوريد، حيث نمثل نخبة من المصانع المعتمدة دولياً في الخليج وشمال شرق أفريقيا.",
-    profWhoDesc2: "نعمل كحلقة وصل موثوقة بين كبرى خطوط الإنتاج العالمية ومشاريع التنمية الحكومية والخاصة—ونخدم الأمانات والبلديات ووزارات الإسكان والنقل وكبار المقاولين بأكثر من 90 منتجاً صناعياً متخصصاً.",
+    profWhoDesc2: "نعمل كحلقة وصل موثوقة بين كبرى خطوط الإنتاج العالمية ومشاريع التنمية الحكومية والخاصة—ونخدم الأمانات والبلديات ووزارات الإسكان والنقل وكبار المقاولين بأكثر من 300 منتجاً صناعياً متخصصاً.",
     profVisionTitle: "الرؤية والرسالة",
     profVisionItem: "رؤيتنا: أن نكون الشريك الإقليمي الأول للتوريد والحلول الهندسية الداعمة للبنية التحتية الحديثة والخدمات البلدية المستدامة في الخليج وشمال شرق أفريقيا.",
     profMissionItem: "رسالتنا: توريد معدات ومواد معتمدة بشهادات الجودة العالمية في المواعيد المحددة، مدعومة باعتمادات فنية واضحة وأسعار تنافسية مباشرة من المصانع ودعم ميداني مستمر.",
@@ -636,15 +670,175 @@ function initFormHandlers() {
 }
 
 /* ==========================================================================
-   5. CATALOG & SINGLE PRODUCT VIEWS
+5. CATALOG (WITH PAGINATION) & SINGLE PRODUCT (WITH IMAGE SLIDER)
    ========================================================================== */
+let cachedProducts = null;
+
+function injectCatalogEnhancementsCSS() {
+  if (document.getElementById("catalog-enhancements-css")) return;
+  const style = document.createElement("style");
+  style.id = "catalog-enhancements-css";
+  style.textContent = `
+    .catalog-meta {
+      margin: 0.75rem 0 1.25rem;
+      color: #64748b;
+      font-size: 0.95rem;
+    }
+    .pagination-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 0.45rem;
+      margin: 2.5rem 0 1rem;
+    }
+    .page-btn {
+      min-width: 40px;
+      height: 40px;
+      padding: 0 0.85rem;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #0f172a;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .page-btn:hover:not(:disabled) {
+      border-color: #b91c1c;
+      color: #b91c1c;
+    }
+    .page-btn.active {
+      background: #b91c1c;
+      border-color: #b91c1c;
+      color: #ffffff;
+    }
+    .page-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .page-ellipsis {
+      padding: 0 0.35rem;
+      color: #64748b;
+      font-weight: 600;
+    }
+    .product-gallery {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+    .gallery-stage {
+      position: relative;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 320px;
+    }
+    .gallery-stage img {
+      width: 100%;
+      max-height: 460px;
+      object-fit: contain;
+      display: block;
+      transition: opacity 0.2s ease;
+    }
+    .gallery-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s ease;
+      z-index: 2;
+    }
+    .gallery-nav:hover {
+      background: #b91c1c;
+    }
+    .gallery-nav.prev { left: 12px; }
+    .gallery-nav.next { right: 12px; }
+    [dir="rtl"] .gallery-nav.prev { left: auto; right: 12px; }
+    [dir="rtl"] .gallery-nav.next { right: auto; left: 12px; }
+    .gallery-counter {
+      position: absolute;
+      bottom: 10px;
+      right: 12px;
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-size: 0.8rem;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+    }
+    [dir="rtl"] .gallery-counter {
+      right: auto;
+      left: 12px;
+    }
+    .gallery-thumbs {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: auto;
+      padding-bottom: 0.25rem;
+    }
+    .gallery-thumb {
+      width: 68px;
+      height: 68px;
+      flex: 0 0 68px;
+      border-radius: 8px;
+      border: 2px solid #e2e8f0;
+      background: #ffffff;
+      padding: 3px;
+      cursor: pointer;
+      object-fit: cover;
+      opacity: 0.7;
+      transition: all 0.2s ease;
+    }
+    .gallery-thumb:hover,
+    .gallery-thumb.active {
+      border-color: #b91c1c;
+      opacity: 1;
+    }
+  `;
+  document.head.appendChild(style);
+}
+
 function renderCatalog(products) {
   const grid = document.getElementById("productGrid");
   if (!grid) return;
 
+  injectCatalogEnhancementsCSS();
   const t = uiText[currentLang];
   const searchInput = document.getElementById("searchInput");
   const categoryFilter = document.getElementById("categoryFilter");
+  const ITEMS_PER_PAGE = 16;
+  let currentPage = 1;
+
+  // Create or reuse results counter and pagination container
+  let metaBar = document.getElementById("catalogMeta");
+  if (!metaBar) {
+    metaBar = document.createElement("div");
+    metaBar.id = "catalogMeta";
+    metaBar.className = "catalog-meta";
+    grid.parentNode.insertBefore(metaBar, grid);
+  }
+
+  let paginationBar = document.getElementById("paginationBar");
+  if (!paginationBar) {
+    paginationBar = document.createElement("div");
+    paginationBar.id = "paginationBar";
+    paginationBar.className = "pagination-bar";
+    grid.parentNode.insertBefore(paginationBar, grid.nextSibling);
+  }
 
   // Populate category dropdown
   categoryFilter.innerHTML = `<option value="all">${t.allCategories}</option>`;
@@ -656,23 +850,120 @@ function renderCatalog(products) {
     categoryFilter.appendChild(opt);
   });
 
-  // Pre-select category if passed via URL (e.g. products.html?category=Containers)
+ // Pre-select category if passed via URL (e.g. products.html?category=Containers)
   const urlCategory = new URLSearchParams(window.location.search).get("category");
+  let isChemicalsGroup = false;
+
   if (urlCategory) {
-    const matchedProduct = products.find(
-      p => p.en.category.toLowerCase() === urlCategory.toLowerCase() || p.ar.category === urlCategory
-    );
-    if (matchedProduct) {
-      categoryFilter.value = matchedProduct[currentLang].category;
+    const key = urlCategory.toLowerCase();
+    if (key === "petrochemicals" || key === "chemicals") {
+      isChemicalsGroup = true;
+    } else {
+      const matchedProduct = products.find(
+        p => p.en.category.toLowerCase() === key || p.ar.category === urlCategory
+      );
+      if (matchedProduct) {
+        categoryFilter.value = matchedProduct[currentLang].category;
+      }
     }
   }
 
-  const drawCards = items => {
-    grid.innerHTML = items.map(p => {
+
+  const getPageNumbers = (totalPages, page) => {
+    if (totalPages <= 7) {
+      return Array.from({ length: totalPages }, (_, i) => i + 1);
+    }
+    const pages = [1];
+    if (page > 3) pages.push("...");
+    for (let i = Math.max(2, page - 1); i <= Math.min(totalPages - 1, page + 1); i++) {
+      pages.push(i);
+    }
+    if (page < totalPages - 2) pages.push("...");
+    pages.push(totalPages);
+    return pages;
+  };
+
+  const renderPagination = (totalItems, totalPages) => {
+    if (totalPages <= 1) {
+      paginationBar.innerHTML = "";
+      return;
+    }
+
+    const pageItems = getPageNumbers(totalPages, currentPage);
+    paginationBar.innerHTML = `
+      <button type="button" class="page-btn" data-page="${currentPage - 1}" ${currentPage === 1 ? "disabled" : ""}>
+        ${t.prevPage}
+      </button>
+      ${pageItems.map(item =>
+        item === "..."
+          ? `<span class="page-ellipsis">…</span>`
+          : `<button type="button" class="page-btn ${item === currentPage ? "active" : ""}" data-page="${item}">${item}</button>`
+      ).join("")}
+      <button type="button" class="page-btn" data-page="${currentPage + 1}" ${currentPage === totalPages ? "disabled" : ""}>
+        ${t.nextPage}
+      </button>
+    `;
+
+    paginationBar.querySelectorAll("button[data-page]").forEach(btn => {
+      btn.onclick = () => {
+        const target = Number(btn.dataset.page);
+        if (target >= 1 && target <= totalPages && target !== currentPage) {
+          currentPage = target;
+          updateView(true);
+        }
+      };
+    });
+  };
+
+const updateView = (shouldScroll = false) => {
+    const term = searchInput.value.toLowerCase().trim();
+    const selectedCat = categoryFilter.value;
+
+    const filtered = products.filter(p => {
+      const data = p[currentLang];
+      const matchesTerm =
+        !term ||
+        data.name.toLowerCase().includes(term) ||
+        data.summary.toLowerCase().includes(term) ||
+        p.en.name.toLowerCase().includes(term);
+
+      const municipalCats = ["Containers", "Dustbins", "Barrels"];
+      const matchesCat =
+        selectedCat !== "all"
+          ? data.category === selectedCat
+          : isChemicalsGroup
+            ? !municipalCats.includes(p.en.category)
+            : true;
+
+      return matchesTerm && matchesCat;
+    });
+
+
+
+    const totalItems = filtered.length;
+    const totalPages = Math.max(1, Math.ceil(totalItems / ITEMS_PER_PAGE));
+    if (currentPage > totalPages) currentPage = 1;
+
+    if (totalItems === 0) {
+      metaBar.textContent = "";
+      grid.innerHTML = `<p style="grid-column:1/-1;text-align:center;color:#64748b;padding:2rem 0;">${t.noProductsFound}</p>`;
+      paginationBar.innerHTML = "";
+      return;
+    }
+
+    const startIdx = (currentPage - 1) * ITEMS_PER_PAGE;
+    const pageSlice = filtered.slice(startIdx, startIdx + ITEMS_PER_PAGE);
+
+    metaBar.textContent = t.showingResults
+      .replace("{start}", startIdx + 1)
+      .replace("{end}", startIdx + pageSlice.length)
+      .replace("{total}", totalItems);
+
+    grid.innerHTML = pageSlice.map(p => {
       const data = p[currentLang];
       return `
         <div class="card">
-          <img src="${p.image}" alt="${data.name}" loading="lazy">
+          <img src="${p.image}" alt="${data.name}" loading="lazy" decoding="async">
           <div class="card-body">
             <span class="badge">${data.category}</span>
             <h3>${data.name}</h3>
@@ -682,38 +973,45 @@ function renderCatalog(products) {
         </div>
       `;
     }).join("");
+
+    renderPagination(totalItems, totalPages);
+
+    if (shouldScroll) {
+      grid.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   };
 
-  const applyFilters = () => {
-    const term = searchInput.value.toLowerCase();
-    const selectedCat = categoryFilter.value;
-    const filtered = products.filter(p => {
-      const data = p[currentLang];
-      const matchesTerm = data.name.toLowerCase().includes(term) || data.summary.toLowerCase().includes(term);
-      const matchesCat = selectedCat === "all" || data.category === selectedCat;
-      return matchesTerm && matchesCat;
-    });
-    drawCards(filtered);
+  searchInput.oninput = () => {
+    currentPage = 1;
+    updateView(false);
+  };
+  categoryFilter.onchange = () => {
+    currentPage = 1;
+    updateView(false);
   };
 
-  searchInput.oninput = applyFilters;
-  categoryFilter.onchange = applyFilters;
-  applyFilters();
+  updateView(false);
 }
 
 function renderProductDetail(products) {
   const detailContainer = document.getElementById("productDetail");
   if (!detailContainer) return;
 
+  injectCatalogEnhancementsCSS();
   const t = uiText[currentLang];
   const id = new URLSearchParams(window.location.search).get("id");
   const product = products.find(p => p.id === id) || products[0];
   const data = product[currentLang];
 
+  const images = Array.isArray(product.images) && product.images.length > 0
+    ? product.images
+    : [product.image];
+  const hasMultiple = images.length > 1;
+
   const inquiryMessage = t.productInquiryMessage.replace("{product}", data.name);
   const inquiryUrl = getWhatsAppUrl(inquiryMessage);
 
-  const specRows = Object.entries(data.specs)
+  const specRows = Object.entries(data.specs || {})
     .map(([key, val]) => `<tr><th>${key}</th><td>${val}</td></tr>`)
     .join("");
 
@@ -725,20 +1023,72 @@ function renderProductDetail(products) {
       <span>${t.backToCatalog}</span>
     </a>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:2rem;align-items:start;">
-      <img src="${product.image}" alt="${data.name}" style="width:100%;border-radius:10px;">
+      <div class="product-gallery">
+        <div class="gallery-stage" id="galleryStage">
+          ${hasMultiple ? `<button type="button" class="gallery-nav prev" id="galleryPrev" aria-label="Previous image">&#10094;</button>` : ""}
+          <img id="galleryMainImg" src="${images[0]}" alt="${data.name}">
+          ${hasMultiple ? `<button type="button" class="gallery-nav next" id="galleryNext" aria-label="Next image">&#10095;</button>` : ""}
+          ${hasMultiple ? `<span class="gallery-counter" id="galleryCounter">1 / ${images.length}</span>` : ""}
+        </div>
+        ${hasMultiple ? `
+          <div class="gallery-thumbs" id="galleryThumbs">
+            ${images.map((src, idx) => `
+              <img src="${src}" alt="${data.name} ${idx + 1}" class="gallery-thumb ${idx === 0 ? "active" : ""}" data-index="${idx}" loading="lazy">
+            `).join("")}
+          </div>
+        ` : ""}
+      </div>
+
       <div>
         <span class="badge">${data.category}</span>
         <h1>${data.name}</h1>
         <p style="margin:1rem 0;color:#475569;">${data.summary}</p>
-        <table class="spec-table">${specRows}</table>
+        ${specRows ? `<table class="spec-table">${specRows}</table>` : ""}
         <a href="${inquiryUrl}" target="_blank" rel="noopener noreferrer" class="btn">${t.requestQuote}</a>
       </div>
     </div>
   `;
+
+  if (hasMultiple) {
+    let activeIdx = 0;
+    const mainImg = document.getElementById("galleryMainImg");
+    const counter = document.getElementById("galleryCounter");
+    const thumbs = detailContainer.querySelectorAll(".gallery-thumb");
+    const stage = document.getElementById("galleryStage");
+
+    const showImage = idx => {
+      activeIdx = (idx + images.length) % images.length;
+      mainImg.src = images[activeIdx];
+      if (counter) counter.textContent = `${activeIdx + 1} / ${images.length}`;
+      thumbs.forEach((thumb, i) => {
+        thumb.classList.toggle("active", i === activeIdx);
+      });
+    };
+
+    document.getElementById("galleryPrev").onclick = () => showImage(activeIdx - 1);
+    document.getElementById("galleryNext").onclick = () => showImage(activeIdx + 1);
+    thumbs.forEach(thumb => {
+      thumb.onclick = () => showImage(Number(thumb.dataset.index));
+    });
+
+    // Touch swipe support on mobile
+    let touchStartX = 0;
+    stage.addEventListener("touchstart", e => {
+      touchStartX = e.changedTouches[0].screenX;
+    }, { passive: true });
+    stage.addEventListener("touchend", e => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 40) {
+        const isRTL = document.documentElement.dir === "rtl";
+        const moveNext = isRTL ? diff > 0 : diff < 0;
+        showImage(moveNext ? activeIdx + 1 : activeIdx - 1);
+      }
+    }, { passive: true });
+  }
 }
 
 /* ==========================================================================
-   6. PAGE INITIALIZATION
+6. PAGE INITIALIZATION
    ========================================================================== */
 async function initPage() {
   await loadComponents();
@@ -778,12 +1128,14 @@ async function initPage() {
     };
   }
 
-  // Load Product Catalog only when needed
+  // Load Product Catalog only when needed (cached after first fetch)
   if (document.getElementById("productGrid") || document.getElementById("productDetail")) {
-    const response = await fetch("data/products.json");
-    const products = await response.json();
-    renderCatalog(products);
-    renderProductDetail(products);
+    if (!cachedProducts) {
+      const response = await fetch("data/products.json");
+      cachedProducts = await response.json();
+    }
+    renderCatalog(cachedProducts);
+    renderProductDetail(cachedProducts);
   }
 }
 
