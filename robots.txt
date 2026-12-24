@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# Keep raw data/script files out of search index
+Disallow: /data/
+
+Sitemap: https://rawafed-alkhaleej.com/sitemap.xml
