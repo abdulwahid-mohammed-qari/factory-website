@@ -1002,6 +1002,29 @@ function renderProductDetail(products) {
   const id = new URLSearchParams(window.location.search).get("id");
   const product = products.find(p => p.id === id) || products[0];
   const data = product[currentLang];
+  // Update SEO title, meta description, and canonical URL for each product
+  const brandName = currentLang === "ar" ? "روافد الخليج" : "Rawafed Al-Khaleej";
+  document.title = `${data.name} | ${brandName}`;
+
+  const rawDesc = data.summary
+    ? `${data.name} — ${data.summary}`
+    : `${data.name} (${data.category}) | ${brandName}`;
+  const cleanDesc = rawDesc.replace(/\s+/g, " ").trim().slice(0, 155);
+
+  const metaDesc =
+    document.getElementById("meta-description") ||
+    document.querySelector('meta[name="description"]');
+  if (metaDesc) metaDesc.setAttribute("content", cleanDesc);
+
+  const canonical =
+    document.getElementById("canonical-url") ||
+    document.querySelector('link[rel="canonical"]');
+  if (canonical) {
+    canonical.setAttribute(
+      "href",
+      `https://rawafed-alkhaleej.com/product?id=${encodeURIComponent(product.id)}`
+    );
+  }
 
   const images = Array.isArray(product.images) && product.images.length > 0
     ? product.images
