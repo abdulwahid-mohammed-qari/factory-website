@@ -3,7 +3,7 @@
    ========================================================================== */
 const CONFIG = {
   whatsappNumber: "201000218460",
-  companyEmail: "ababab11a@gmail.com",
+  companyEmail: "info@rawafed-alkhaleej.com",
   web3formsKey: ""
 };
 
